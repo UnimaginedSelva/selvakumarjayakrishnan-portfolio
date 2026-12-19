@@ -1737,7 +1737,7 @@ Review continuously. Change deliberately.`,
     framework: 'Industry Trends',
     frameworkTag: 'Industry Trends',
     series: 'Industry & Technology Trends',
-    date: '2026-12-21T10:30:00+05:30',
+    date: '2026-12-21T08:00:00+05:30',
     readTime: '6 min',
     summary: "In 2026, AI got more capable and more widely used, and most organizations are still learning how to absorb it. That gap, not the technology, is what 2027 will test.",
     content: `![AI in 2026: the absorption gap. A wave of golden light meets people on a shore holding bowls, buckets, a watering can and lanterns, some already glowing. Adoption is 88% of organizations, while about 6% of respondents credit AI with at least 5% of earnings.](/P35_Image.jpg)
