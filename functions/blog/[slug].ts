@@ -131,6 +131,11 @@ const POSTS: Record<string, PostMeta> = {
       'Why the pace of AI tools should not set the pace of change inside an organization.',
     image: '/P34_Image.png',
   },
+  'ai-2026-what-mattered-what-2027-will-test': {
+    title: "AI in 2026: What mattered, and what 2027 will test",
+    description:
+      "In 2026, AI got more capable and more widely used, and most organizations are still learning how to absorb it. That gap, not the technology, is what 2027 will test.",
+  },
 };
 
 function escapeHtml(s: string): string {

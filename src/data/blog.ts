@@ -1730,4 +1730,83 @@ Review continuously. Change deliberately.`,
     linkedInUrl: '',
     tags: ['Practitioner Reflection', 'OPERATE™', 'TRANSFORM™', 'Change Management', 'AI Adoption'],
   },
+  {
+    id: 'ai-2026-what-mattered-what-2027-will-test',
+    title: "AI in 2026: What mattered, and what 2027 will test",
+    subtitle: "In 2026, AI got more capable and more widely used, and most organizations are still learning how to absorb it. That gap, not the technology, is what 2027 will test.",
+    framework: 'Industry Trends',
+    frameworkTag: 'Industry Trends',
+    series: 'Industry & Technology Trends',
+    date: '2026-12-21',
+    readTime: '6 min',
+    summary: "In 2026, AI got more capable and more widely used, and most organizations are still learning how to absorb it. That gap, not the technology, is what 2027 will test.",
+    content: `[Stanford’s AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) reports that performance on the SWE-bench Verified coding benchmark rose from 60% to near 100% in a single year, and that organizational adoption reached 88%. Yet [McKinsey’s 2026 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) finds only about 6% of respondents attribute at least 5% of their earnings before interest and taxes to AI, the same share as a year earlier.
+
+This post covers what the evidence shows, what named analysts expect next, and what it asks of the people who lead change. Every figure links to the page I read, and forecasts are labeled as forecasts.
+
+## What 2026 proved
+
+Capability, scale and capital all moved in 2026. These are the milestones I could trace to a primary source.
+
+- **Science.** On 28 January, Google DeepMind published [AlphaGenome in Nature](https://pubmed.ncbi.nlm.nih.gov/41606153/). It takes one megabase of DNA sequence and predicts regulatory effects at single-base resolution. The authors report it matches or exceeds the strongest external models in 25 of 26 variant effect evaluations. In November, DeepMind announced [AlphaGenome 2](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/) for cell-type-specific predictions. That one links a preprint and is not yet peer reviewed.
+- **Open models.** On 24 April, DeepSeek released [V4 Preview](https://www.deepseek.com/en/news/v4-preview/) with open weights and a 1 million token context as the default. DeepSeek says V4-Pro rivals top closed models, a claim its page makes without benchmark numbers in the text.
+- **Frontier releases.** OpenAI’s [release page](https://openai.com/research/index/release/) lists GPT-6.3 Astra as its new flagship model on 11 December.
+- **Agents at scale.** [McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) found that 40% of respondents at organizations with more than $1 billion in revenue are scaling AI agents, up from 27% a year earlier.
+- **Capital.** Anthropic’s [SEC prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), dated 18 November, covers a Nasdaq listing under the ticker ANT at $83.00 a share, an offering of $81.34 billion. It reports $17.0 billion of revenue for the third quarter and about $900.9 billion in compute and infrastructure commitments.
+- **Regulation.** The [EU AI Omnibus](https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force) entered into force on 27 July and moved the Annex III high-risk rules to 2 December 2027. In the United States, the [White House Accord on Super Intelligence](https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence) of 29 September was signed by Google, Anthropic, Meta, OpenAI, xAI and Nvidia, and is voluntary. On 16 December, President Trump said Amazon and Microsoft would be allowed to sign, which would bring the accord to eight companies.
+
+## The gap: what the data says is not working yet
+
+Spending and adoption are rising faster than measurable returns.
+
+- **Returns are concentrated.** In McKinsey’s survey, only about 6% of respondents are high performers on AI, unchanged from the year before, even as 40% of the largest firms are scaling agents.
+- **Some flagship deployments will be reversed.** In its [Predictions 2027 AI series](https://www.forrester.com/blogs/predictions-2027-disruption-unleashed/), Forrester forecasts that at least three well-known enterprises will reverse a flagship AI deployment or push it back a year, and that one dollar in five of business technology spending will go to AI.
+- **CIOs will miss ROI targets.** [Forrester’s tech leadership predictions](https://www.forrester.com/blogs/predictions-2027-the-seat-at-the-table-comes-with-a-few-surprises/) say more than half of CIOs will miss their AI return targets in 2027, and one in four will create an agent operating model office.
+- **Costs surprise.** In an [October 26 release](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-identifies-the-top-ai-trends-in-infrastructure-and-it-operations-for-2027), Gartner predicted that through 2027, enterprises running AI agents in IT operations on uncapped, token-based pricing will exceed initial cost expectations by more than 50%.
+- **Early-career jobs show a gap.** [Stanford’s Canaries research](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/) finds employment of workers aged 22 to 25 in AI-exposed occupations is 19% below where it would be had it kept pace with less-exposed peers. The authors call these early, descriptive indicators and not causal estimates.
+
+The common thread is absorption. The technology works in a demo faster than an organization can change how it works.
+
+## What 2027 will test
+
+These are forecasts from named analysts, not facts. Each one is a bet on how fast organizations absorb what the technology can already do.
+
+- **Spending.** [Gartner forecasts](https://www.gartner.com/en/newsroom/press-releases/2026-11-12-gartner-forecasts-artificial-intelligence-infrastructure-spending-to-represent-59-percent-of-total-global-artificial-intelligence-spending-in-2027) worldwide AI spending of about $4 trillion in 2027, up 47.5% from 2026, with AI infrastructure at 59% of the total.
+- **Power.** In a 24 November note, Goldman Sachs commodities analysts put US data center capacity at 64 gigawatts at the end of 2026 and 92 gigawatts by the end of 2027, an addition of 28 gigawatts, [as reported by Blockspace](https://blockspace.media/insight/us-data-center-power-forecast/).
+- **Cancellations.** In a June 2025 press release, [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) predicted that over 40% of agentic AI projects will be canceled by the end of 2027.
+- **Sovereignty.** [Forrester](https://www.forrester.com/blogs/predictions-2027-ais-sovereignty-crisis-drives-governments-to-attempt-greater-control/) predicts that a state-sponsored autonomous AI attack will lead at least one G7 nation to move a sensitive system into an air-gapped environment, and that political intervention will derail $40 billion in government technology procurement.
+- **Rules.** Under the [EU AI Omnibus](https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force), high-risk obligations under Annex III start on 2 December 2027, and Annex I obligations on 2 August 2028.
+
+The EU date is the only item here that is fixed. Everything else depends on whether organizations can turn capability into changed work.
+
+## The human side: review continuously, change deliberately
+
+Absorption is a people problem before it is a technology problem. Models change every few months, while habits, roles and incentives change over quarters. Teams that wait for the technology to settle fall behind, and teams that chase every release exhaust their people. In my experience, absorption usually stalls on incentives, role design and governance before it stalls on the tools.
+
+The approach I come back to is simple: review continuously, change deliberately. Keep a steady rhythm of looking at what the tools can now do and what the work actually needs. Then make each change on purpose, with a named owner, a measure, and a way to learn from it.
+
+The frameworks I have published on adoption, operating models and trust are designed for that second half, and 2027 will show how much it matters.
+
+If 2026 was the year capability moved, which part of your organization is least ready to absorb it?
+
+## Sources
+
+Links go to the pages I opened. Confidence notes mark where a claim is narrower than it first sounds.
+
+- [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report), 13 April. High confidence.
+- [McKinsey, The state of AI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai). High confidence.
+- [AlphaGenome, Nature](https://pubmed.ncbi.nlm.nih.gov/41606153/), 28 January. High confidence. [AlphaGenome 2](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/), 11 November, links a preprint and is not peer reviewed.
+- [DeepSeek V4 Preview](https://www.deepseek.com/en/news/v4-preview/), 24 April. High confidence on specifications, vendor claims on performance.
+- [OpenAI release page](https://openai.com/research/index/release/), GPT-6.3 Astra, 11 December. Vendor page.
+- [Anthropic SEC prospectus 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), 18 November. High confidence. Disclosure: Anthropic made the assistant that helped draft this post.
+- [EU AI Omnibus](https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force), in force 27 July. High confidence.
+- [White House Accord on Super Intelligence](https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence), 29 September. High confidence. Voluntary. The 16 December Amazon and Microsoft announcement is from [Reuters via Yahoo](https://www.yahoo.com/news/politics/articles/trump-says-amazon-microsoft-allowed-003907432.html), medium confidence: permission to sign, not a confirmed signing.
+- [Stanford Canaries research](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/). High confidence, descriptive and not causal.
+- Forrester Predictions 2027: [AI spending and governance](https://www.forrester.com/blogs/predictions-2027-disruption-unleashed/), [tech leadership](https://www.forrester.com/blogs/predictions-2027-the-seat-at-the-table-comes-with-a-few-surprises/) and [sovereignty](https://www.forrester.com/blogs/predictions-2027-ais-sovereignty-crisis-drives-governments-to-attempt-greater-control/), October 2026. Forecasts.
+- Gartner: [AI spending forecast](https://www.gartner.com/en/newsroom/press-releases/2026-11-12-gartner-forecasts-artificial-intelligence-infrastructure-spending-to-represent-59-percent-of-total-global-artificial-intelligence-spending-in-2027), 12 November, and [IT operations trends](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-identifies-the-top-ai-trends-in-infrastructure-and-it-operations-for-2027), 26 October. Forecasts.
+- [Gartner, 40% of agentic AI projects canceled](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027), 25 June 2025. Forecast.
+- [Blockspace on Goldman Sachs US data center forecast](https://blockspace.media/insight/us-data-center-power-forecast/), 3 December. Secondary report of a Goldman note, so medium confidence. Forecast.`,
+    linkedInUrl: '',
+    tags: ['Industry Trends', 'AI Adoption', 'Change Management'],
+  },
 ]
