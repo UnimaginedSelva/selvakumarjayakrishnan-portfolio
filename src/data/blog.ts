@@ -1740,7 +1740,9 @@ Review continuously. Change deliberately.`,
     date: '2026-12-21',
     readTime: '6 min',
     summary: "In 2026, AI got more capable and more widely used, and most organizations are still learning how to absorb it. That gap, not the technology, is what 2027 will test.",
-    content: `[Stanford’s AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) reports that performance on the SWE-bench Verified coding benchmark rose from 60% to near 100% in a single year, and that organizational adoption reached 88%. Yet [McKinsey’s 2026 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) finds only about 6% of respondents attribute at least 5% of their earnings before interest and taxes to AI, the same share as a year earlier.
+    content: `![AI in 2026: the absorption gap. A wave of golden light meets people on a shore holding bowls, buckets, a watering can and lanterns, some already glowing. Adoption is 88% of organizations, while about 6% credit AI with at least 5% of earnings.](/P35_Image.jpg)
+
+[Stanford’s AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) reports that performance on the SWE-bench Verified coding benchmark rose from 60% to near 100% in a single year, and that organizational adoption reached 88%. Yet [McKinsey’s 2026 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) finds only about 6% of respondents attribute at least 5% of their earnings before interest and taxes to AI, the same share as a year earlier.
 
 This post covers what the evidence shows, what named analysts expect next, and what it asks of the people who lead change. Every figure links to the page I read, and forecasts are labeled as forecasts.
 

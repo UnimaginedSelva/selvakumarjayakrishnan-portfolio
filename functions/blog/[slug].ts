@@ -135,6 +135,7 @@ const POSTS: Record<string, PostMeta> = {
     title: "AI in 2026: What mattered, and what 2027 will test",
     description:
       "In 2026, AI got more capable and more widely used, and most organizations are still learning how to absorb it. That gap, not the technology, is what 2027 will test.",
+    image: '/P35_Image.jpg',
   },
 };
 
