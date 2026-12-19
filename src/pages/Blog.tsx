@@ -38,7 +38,7 @@ function PostCard({ post, onClick }: { post: BlogPost; onClick: () => void }) {
       <div className="flex items-center justify-between text-xs text-stone-400">
         <span className="flex items-center gap-1.5">
           <Calendar size={11} />
-          {new Date(post.date).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' })}
+          {new Date(post.date).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' })}
         </span>
         <span className="flex items-center gap-3">
           <span className="flex items-center gap-1"><Clock size={11} />{post.readTime}</span>
@@ -63,7 +63,7 @@ function PostDetail({ post }: { post: BlogPost }) {
         </span>
         <span className="text-stone-400 text-xs flex items-center gap-1">
           <Calendar size={11} />
-          {new Date(post.date).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' })}
+          {new Date(post.date).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' })}
         </span>
         <span className="text-stone-400 text-xs flex items-center gap-1">
           <Clock size={11} />
