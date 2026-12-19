@@ -1737,14 +1737,14 @@ Review continuously. Change deliberately.`,
     framework: 'Industry Trends',
     frameworkTag: 'Industry Trends',
     series: 'Industry & Technology Trends',
-    date: '2026-12-21',
+    date: '2026-12-21T10:30:00+05:30',
     readTime: '6 min',
     summary: "In 2026, AI got more capable and more widely used, and most organizations are still learning how to absorb it. That gap, not the technology, is what 2027 will test.",
     content: `![AI in 2026: the absorption gap. A wave of golden light meets people on a shore holding bowls, buckets, a watering can and lanterns, some already glowing. Adoption is 88% of organizations, while about 6% of respondents credit AI with at least 5% of earnings.](/P35_Image.jpg)
 
 [Stanford’s AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) reports that performance on the SWE-bench Verified coding benchmark rose from 60% to near 100% in a single year, and that organizational adoption reached 88%. Yet [McKinsey’s 2026 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) finds only about 6% of respondents attribute at least 5% of their earnings before interest and taxes to AI, the same share as a year earlier.
 
-This post covers what the evidence shows, what named analysts expect next, and what it asks of the people who lead change. Every figure links to the page I read, and forecasts are labeled as forecasts.
+This post covers what the evidence shows, what named analysts expect next, and what it asks of the people who lead change. Every figure links to its source, and forecasts are labeled as forecasts.
 
 ## What 2026 proved
 
@@ -1761,7 +1761,7 @@ Capability, scale and capital all moved in 2026. These are the milestones I coul
 
 Spending and adoption are rising faster than measurable returns.
 
-- **Returns are concentrated.** In McKinsey’s survey, only about 6% of respondents are high performers on AI, unchanged from the year before, even as 40% of the largest firms are scaling agents.
+- **Returns are concentrated.** In McKinsey’s survey, only about 6% of respondents are high performers on AI, unchanged from the year before, even as 40% of respondents at firms with more than $1 billion in revenue are scaling agents.
 - **Some flagship deployments will be reversed.** In its [Predictions 2027 AI series](https://www.forrester.com/blogs/predictions-2027-disruption-unleashed/), Forrester forecasts that at least three well-known enterprises will reverse a flagship AI deployment or push it back a year, and that one dollar in five of business technology spending will go to AI.
 - **CIOs will miss ROI targets.** [Forrester’s tech leadership predictions](https://www.forrester.com/blogs/predictions-2027-the-seat-at-the-table-comes-with-a-few-surprises/) say more than half of CIOs will miss their AI return targets in 2027, and one in four will create an agent operating model office.
 - **Costs surprise.** In an [October 26 release](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-identifies-the-top-ai-trends-in-infrastructure-and-it-operations-for-2027), Gartner predicted that through 2027, enterprises running AI agents in IT operations on uncapped, token-based pricing will exceed initial cost expectations by more than 50%.
@@ -1789,11 +1789,11 @@ The approach I come back to is simple: review continuously, change deliberately.
 
 The frameworks I have published on adoption, operating models and trust are designed for that second half, and 2027 will show how much it matters.
 
-If 2026 was the year capability moved, which part of your organization is least ready to absorb it?
+If 2026 was the year capability moved, where does absorption stall in your organization: governance, incentives, or day-to-day workflows?
 
 ## Sources
 
-Links go to the pages I opened. Confidence notes mark where a claim is narrower than it first sounds.
+Links go to the source pages. Confidence notes mark where a claim is narrower than it first sounds.
 
 - [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report), 13 April. High confidence.
 - [McKinsey, The state of AI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai). High confidence.
