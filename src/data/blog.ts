@@ -1767,7 +1767,7 @@ Spending and adoption are rising faster than measurable returns.
 - **Costs surprise.** In an [October 26 release](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-identifies-the-top-ai-trends-in-infrastructure-and-it-operations-for-2027), Gartner predicted that through 2027, enterprises running AI agents in IT operations on uncapped, token-based pricing will exceed initial cost expectations by more than 50%.
 - **Early-career jobs show a gap.** [Stanford’s Canaries research](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/) finds employment of workers aged 22 to 25 in AI-exposed occupations is 19% below where it would be had it kept pace with less-exposed peers. The authors call these early, descriptive indicators and not causal estimates.
 
-The common thread is absorption. The technology works in a demo faster than an organization can change how it works.
+The common thread is absorption. The technology works in a demo faster than an organization can change how it works. These figures are survey based and cannot show cause. Absorption is my reading of the gap.
 
 ## What 2027 will test
 
