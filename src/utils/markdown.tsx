@@ -173,6 +173,23 @@ export function renderMarkdown(content: string): ReactNode {
       flushParagraph()
       flushList()
       const [, alt, src] = imgMatch
+      if (src.endsWith('.mp4')) {
+        // Same syntax as an image; the poster is the .mp4 path with _poster.jpg.
+        blocks.push(
+          <video
+            key={`vid-${key}`}
+            src={src}
+            poster={src.replace(/\.mp4$/, '_poster.jpg')}
+            aria-label={alt}
+            controls
+            playsInline
+            preload="metadata"
+            className="my-8 w-full aspect-video rounded-xl border border-stone-300 shadow-md shadow-stone-400/20"
+          />
+        )
+        key++
+        continue
+      }
       blocks.push(
         <figure key={`img-${key}`} className="my-8 -mx-2 sm:mx-0">
           <img

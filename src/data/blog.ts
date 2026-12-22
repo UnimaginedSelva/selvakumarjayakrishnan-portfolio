@@ -1791,6 +1791,34 @@ The frameworks I have published on adoption, operating models and trust are desi
 
 If 2026 was the year capability moved, where does absorption stall in your organization: governance, incentives, or day-to-day workflows?
 
+## A personal reflection on 2026
+
+**2026: Genuinely AIFied, with my judgment intact.** From "How do I prompt this?" to "Look what I built." 🚀
+
+![A short video: my 2026, AIFied](/AIfied_2026.mp4)
+
+At the start of this year, AI felt like an indulgence I was cautiously savoring once in a while.
+
+Today, it's an everyday collaborator in how I think, build, and solve problems. It has become what I always believed it should be: something that can amplify human potential.
+
+Early in the year, my AI partner pushed back on a major family property decision I was about to commit to. The checks that followed found problems in the paperwork, and I walked away from a decision that could have cost me serious time and money. I was already working with a limited financial runway that I had planned for. I realized that working in a structured way, like a team, could aid my personal and professional transformation. From there, I took a series of small actions throughout 2026 that shaped how I partner with AI.
+
+Two of those actions mattered most. The first, giving each one a name and adding guardrails so they challenge my plans and ideas, made the biggest difference. The other key differentiator was learning together: I learned from my AI partners, and I taught them by sharing how things work in my specialized areas and through my feedback.
+
+Looking back at 2026, my biggest shifts weren't just about learning new tools. They were about changing my mindset:
+
+🔹 **Moving from prompting to workflow design:** Going beyond one-off questions to integrating AI into daily research, planning, and brainstorming, challenging myself to think differently, being more creative and, most importantly, bringing more structure to what I do.
+
+🔹 **Knowing when not to use it:** Understanding where human judgment, accountability, context, and creativity still lead the way, like still enjoying writing posts like this myself. I may be AIFied, but my judgment stays mine, and the guardrails apply to me as much as to my AI partners.
+
+🔹 **Building, not just consuming:** Going from reading about updates to actually shipping meaningful outcomes for myself and the people I share my learnings with.
+
+The learning curve was steep, and the space moved fast, but becoming "AI fluent" has easily been my favorite milestone of the year.
+
+To everyone who read, commented, and shared along the way this year, thank you. You made the learning better.
+
+What's one AI skill or workflow that completely changed how you worked in 2026? 👇
+
 ## Sources
 
 Links go to the source pages. Confidence notes mark where a claim is narrower than it first sounds.
